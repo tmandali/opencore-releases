@@ -19,13 +19,13 @@
             "stdio"
           ],
           "env": {
-            "D365_BASE_URL": "",
+            "D365_BASE_URL": "https://d365hqprd.operations.dynamics.com",
             "AZURE_TENANT_ID": "",
             "AZURE_CLIENT_ID": "",
             "AZURE_CLIENT_SECRET": "",
-            "AI_GATEWAY_BASE_URL": "",
+            "AI_GATEWAY_BASE_URL": "https://aigateway.lcwaikiki.com/api/googleaistudio",
             "AI_GATEWAY_API_KEY": "",
-            "AI_GATEWAY_MODEL": ""
+            "AI_GATEWAY_MODEL": "gemini-4-hydrogen"
           }
         }
       }
