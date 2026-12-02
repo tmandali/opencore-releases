@@ -8,8 +8,9 @@
       "description": "Dynamics 365 F&O muhasebe ve gider denetmen ADK & ACP v2 ajanı (TDHP & GİB mevzuatı).",
       "distribution": {
         "uvx": {
-          "package": "--with",
+          "package": "--system-certs",
           "args": [
+            "--with",
             "https://github.com/tmandali/opencore-releases/releases/download/v1.0.23/adk_acp-0.1.0-py3-none-any.whl",
             "--from",
             "https://github.com/tmandali/opencore-releases/releases/download/v1.0.23/denetmen_agent-0.2.0-py3-none-any.whl",
