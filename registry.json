@@ -2,32 +2,23 @@
   "version": "1.0.0",
   "agents": [
     {
-      "id": "denetmen-agent",
-      "name": "Denetmen",
+      "id": "denetmen_remote",
+      "name": "Denetmen (IIS)",
       "version": "0.2.0",
-      "description": "Dynamics 365 F&O muhasebe ve gider denetmen ADK & ACP v2 ajanı (TDHP & GİB mevzuatı).",
+      "description": "Sunucudaki (IIS HTTPS) Dynamics 365 F&O TDHP & GİB Denetmen ACP v2 ajanı.",
+      "appName": "denetmen_agent",
+      "maxHitlRounds": 50,
+      "opencoreTools": {
+        "enabled": true,
+        "groups": [
+          "fs_read",
+          "schedule",
+          "ui"
+        ]
+      },
       "distribution": {
-        "uvx": {
-          "package": "--system-certs",
-          "args": [
-            "--with",
-            "https://github.com/tmandali/opencore-releases/releases/download/v1.0.23/adk_acp-0.1.0-py3-none-any.whl",
-            "--from",
-            "https://github.com/tmandali/opencore-releases/releases/download/v1.0.23/denetmen_agent-0.2.0-py3-none-any.whl",
-            "denetmen",
-            "acp",
-            "--transport",
-            "stdio"
-          ],
-          "env": {
-            "D365_BASE_URL": "https://d365hqprd.operations.dynamics.com",
-            "AZURE_TENANT_ID": "",
-            "AZURE_CLIENT_ID": "",
-            "AZURE_CLIENT_SECRET": "",
-            "AI_GATEWAY_BASE_URL": "https://aigateway.lcwaikiki.com/api/googleaistudio",
-            "AI_GATEWAY_API_KEY": "",
-            "AI_GATEWAY_MODEL": "gemini-4-hydrogen"
-          }
+        "http": {
+          "url": "https://erpappservice.lcwaikiki.com/denetmen/acp"
         }
       }
     }
